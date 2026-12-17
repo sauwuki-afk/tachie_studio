@@ -1,9 +1,9 @@
 {
   "name": "立ち絵スタジオ＋",
-  "short_name": "立ち絵スタジオ",
-  "lang": "ja",
-  "start_url": "./",
+  "short_name": "立ち絵スタジオ＋",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#fbf7fb",
-  "theme_color": "#f8eff6"
+  "theme_color": "#f8eff6",
+  "lang": "ja"
 }
